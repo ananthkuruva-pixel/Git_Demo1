@@ -1,0 +1,21 @@
+name: My CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Build application
+        run: echo "Building application"
+
+  test:
+    runs-on: windows-latest
+
+    steps:
+      - name: Run tests
+        run: echo "Running tests"
