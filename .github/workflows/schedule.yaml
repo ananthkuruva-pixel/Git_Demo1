@@ -1,0 +1,13 @@
+name: schedule workflow
+
+on:
+ schedule:
+      - cron: '0/1 * * * *'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Runs the schedule task
+        run: echo "Schedule running"
